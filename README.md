@@ -110,6 +110,7 @@ Each proposal has its own file. The catalogue below is ordered by its globally u
 | [102](hip-0102.md) | Main menu UI | Prefill saves with the last saved filename | [Noumenon72](https://www.reddit.com/user/Noumenon72/) | **DRAFT** | Simple |
 | [103](hip-0103.md) | Hero UI — artifacts | Show whether duplicate artifact effects stack | Alexander Cyon | **DRAFT** | Simple |
 | [104](hip-0104.md) | Main menu UI | Show the scenario name for AUTOSAVE | Alexander Cyon | **DRAFT** | Simple |
+| [105](hip-0105.md) | Main menu UI | Unify loading with a Scenario/Campaign filter | Alexander Cyon | **DRAFT** | Average |
 
 ## Invitation
 
