@@ -111,6 +111,7 @@ Each proposal has its own file. The catalogue below is ordered by its globally u
 | [103](hip-0103.md) | Hero UI — artifacts | Show whether duplicate artifact effects stack | Alexander Cyon | **DRAFT** | Simple |
 | [104](hip-0104.md) | Main menu UI | Show the scenario name for AUTOSAVE | Alexander Cyon | **DRAFT** | Simple |
 | [105](hip-0105.md) | Main menu UI | Unify loading with a Scenario/Campaign filter | Alexander Cyon | **DRAFT** | Average |
+| [106](hip-0106.md) | Adventure Map UI | Show formal victory and loss conditions | Alexander Cyon | **DRAFT** | Average |
 
 ## Invitation
 
