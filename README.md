@@ -112,6 +112,8 @@ Each proposal has its own file. The catalogue below is ordered by its globally u
 | [104](hip-0104.md) | Main menu UI | Show the scenario name for AUTOSAVE | Alexander Cyon | **DRAFT** | Simple |
 | [105](hip-0105.md) | Main menu UI | Unify loading with a Scenario/Campaign filter | Alexander Cyon | **DRAFT** | Average |
 | [106](hip-0106.md) | Adventure Map UI | Show formal victory and loss conditions | Alexander Cyon | **DRAFT** | Average |
+| [107](hip-0107.md) | Hero UI | Show the morale modifier total at the top | Alexander Cyon | **DRAFT** | Simple |
+| [108](hip-0108.md) | Hero UI | Show the luck modifier total at the top | Alexander Cyon | **DRAFT** | Simple |
 
 ## Invitation
 
